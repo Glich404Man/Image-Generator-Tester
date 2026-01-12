@@ -27,7 +27,7 @@ Operating System: Windows, macOS, or Linux
 
 Step 1: Clone the repository
 bash
-git clone https://github.com/YOUR_USER/image-generator-tester.git
+git clone https://github.com/Glich404Man/image-generator-tester.git
 cd image-generator-tester
 Step 2: Install Dependencies
 bash
